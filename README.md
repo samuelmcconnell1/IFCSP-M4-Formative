@@ -29,6 +29,11 @@ The design uses a modular structure, splitting out player interaction, quiz func
 - Python 3 installed on your PC.
 - Git / GitHub to clone the repository.
 
+The application uses  Python's standard library.
+- random
+- time
+No additional packages or dependencies need to be installed.
+
 ### 🛠️ Installation
 
 1. Clone the GitHub repository:
