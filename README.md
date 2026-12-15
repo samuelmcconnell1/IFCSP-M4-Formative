@@ -27,10 +27,10 @@ The design uses a modular structure, splitting out player interaction, quiz func
 
 ### Installation
 1. Clone the GitHub repository:
-git clone https://github.com/USERNAME/REPOSITORY.git
+git clone https://github.com/samuelmcconnell1/IFCSP-M4-Formative.git
 
 2. Navigate to the project directory:
-cd REPOSITORY
+cd IFCSP-M4-Formative
 
 3. Run the application:
 python main.py
