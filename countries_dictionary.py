@@ -1,0 +1,81 @@
+"""A dictionary of continents, countries and capital cities.
+
+Contains a dictionary listing out continents, each containing 10 countries
+and their capital cities.
+This dictionary is used to create questions in the Quiz.py file.
+"""
+
+countries_capitals = {
+    "Europe": {
+        "France": "Paris",
+        "Germany": "Berlin",
+        "Italy": "Rome",
+        "Spain": "Madrid",
+        "Portugal": "Lisbon",
+        "Netherlands": "Amsterdam",
+        "Belgium": "Brussels",
+        "Switzerland": "Bern",
+        "Ireland": "Dublin",
+        "Greece": "Athens",
+    },
+    "Asia": {
+        "Japan": "Tokyo",
+        "China": "Beijing",
+        "India": "New Delhi",
+        "Thailand": "Bangkok",
+        "South Korea": "Seoul",
+        "Vietnam": "Hanoi",
+        "Malaysia": "Kuala Lumpur",
+        "Singapore": "Singapore",
+        "Indonesia": "Jakarta",
+        "Saudi Arabia": "Riyadh",
+    },
+    "Africa": {
+        "Egypt": "Cairo",
+        "Kenya": "Nairobi",
+        "Nigeria": "Abuja",
+        "Ghana": "Accra",
+        "Morocco": "Rabat",
+        "Algeria": "Algiers",
+        "Tunisia": "Tunis",
+        "Ethiopia": "Addis Ababa",
+        "Zimbabwe": "Harare",
+        "Tanzania": "Dodoma",
+    },
+    "North America": {
+        "United States": "Washington, D.C.",
+        "Canada": "Ottawa",
+        "Mexico": "Mexico City",
+        "Cuba": "Havana",
+        "Jamaica": "Kingston",
+        "Dominican Republic": "Santo Domingo",
+        "Guatemala": "Guatemala City",
+        "Costa Rica": "San Jose",
+        "Panama": "Panama City",
+        "Bahamas": "Nassau",
+    },
+    "South America": {
+        "Brazil": "Brasilia",
+        "Argentina": "Buenos Aires",
+        "Chile": "Santiago",
+        "Colombia": "Bogota",
+        "Peru": "Lima",
+        "Venezuela": "Caracas",
+        "Ecuador": "Quito",
+        "Uruguay": "Montevideo",
+        "Paraguay": "Asuncion",
+        "Bolivia": "Sucre",
+    },
+    "Oceania": {
+        "Australia": "Canberra",
+        "New Zealand": "Wellington",
+        "Fiji": "Suva",
+        "Papua New Guinea": "Port Moresby",
+        "Samoa": "Apia",
+        "Tonga": "Nuku'alofa",
+        "Vanuatu": "Port Vila",
+        "Solomon Islands": "Honiara",
+        "Kiribati": "South Tarawa",
+        "Marshall Islands": "Majuro",
+    },
+}
