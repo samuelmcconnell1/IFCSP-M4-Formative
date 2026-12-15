@@ -1,15 +1,15 @@
-# Capital City Quiz 🌍
+# 🌍 Capital City Quiz 
 ![Capital City Quiz](Globe_spin.gif)
 
 This repository contains a simple terminal-based geography quiz, where the user is asked to identify the capital city for 5 countries from their chosen continent.
 This has been created for the Module4 Formative for LCSCI4278A Intensive Foundations of Computer Science and Programming course.
 
-## Description:
+## 📝 Description:
 Capital City Quiz is an interactive terminal based python application, created to test a players knowledge of capital cities across the world.
 Players can select a continent, and will be given five randomly generated multiple choice questions to answer. Each question provides three incorrect options and one correct option to choose from. A point is awarded for each correct answer.
 The design uses a modular structure, splitting out player interaction, quiz functionality, a dictionary containing the geographic data and terminal formatting.
 
-## Features
+## ⭐ Features
 - **Player Greeting**: Player is greeted and required to input their name.
 - **Continent Selection**: Choose the category of questions from six continents: Europe, Asia, Africa, North America, South America and Oceania.
 -  **Randomised Questions**: Five countries are randomly selected from the chose continent.
@@ -19,13 +19,13 @@ The design uses a modular structure, splitting out player interaction, quiz func
 -  **Coloured Terminal Output**: Uses ANSI codes to highlight headings and questions.
 -  **Modular Design**: Different parts of the application are separated into individual Python modules.
 
-## Getting Started
+## 🧩 Getting Started
 
-### Prerequisites
+### ✅ Prerequisites
 - Python 3 installed on your PC.
 - Git / GitHub to clone the repository.
 
-### Installation
+### 🛠️ Installation
 1. Clone the GitHub repository:
 git clone https://github.com/samuelmcconnell1/IFCSP-M4-Formative.git
 
@@ -35,7 +35,7 @@ cd IFCSP-M4-Formative
 3. Run the application:
 python main.py
 
-## How to play
+## 📖 How to play
 1. Launch the application by running main.py
 2. Enter your name when prompted.
 3. Select **Play Quiz** from the main menu.
@@ -44,7 +44,15 @@ python main.py
 6. Receive feedback after each answer, as well as a running score.
 7. After all five questions are answered, receive a final score.
 
-## Gameplay example
+## 🎮 Application example
+
+### 🎥 Clink below for a video example of the quiz application running:
+
+[Watch Capital City Quiz Gameplay](Capital%20City%20Quiz.mp4)
+
+
+### 📟 See below the example output of the quiz application:
+
 Capital City quiz!
 
 What is your name?
@@ -94,3 +102,52 @@ Enter your answer (1-4):
 2
 
 Incorrect! The correct answer was Rome.
+
+
+## Technical Implementation
+The application uses the following Python concepts:
+
+### Dictionaries
+Geographical information is stored in a nested dictionary containing six continents, each with ten countries and their respective capital cities.
+The selected continent determines which countries and capital cities are available for question generation.
+
+### Functions
+The application separates different responsibilities into reusable functions.
+
+#### Key functions include:
+
+- welcome_player() - Greets the player and collects their name.
+- main_menu() - Displays the available menu options.
+- select_continent() - Allows the player to choose a continent.
+- generate_questions() - Generates five random multiple-choice questions.
+- ask_questions() - Displays questions, validates answers and calculates the final score.
+
+### Modular programming
+The application uses a modular structure, with different Python files responsible for specific functionality.
+
+Capital-City-Quiz/
+- countries_dictionary.py
+- main.py
+- player.py
+- quiz.py
+- text_colour.py
+
+The main.py script coordinates these scripts & functions to control the application.
+
+### Randomisation
+Python's built-in random module is used to generate questions.
+- random.sample() selects five unique countries and three incorrect answers for each question.
+- random.shuffle() randomises the order of the multiple-choice answers.
+This ensures that questions and answer positions can vary between quiz sessions.
+
+### Input Validation
+Input validation is implemented throughout the application to prevent invalid menu selections and answers.
+The program checks that the player's input is numeric and falls within the available options.
+Invalid inputs trigger an error message and allow the player to try again.
+
+## Current Limitations
+- Each continent currently contains ten countries.
+- Each quiz consists of five questions.
+- Scores are not saved after the application closes.
+- A scoreboard is not available with memory of previous attempts.
+- Players must restart the application to play another quiz.
